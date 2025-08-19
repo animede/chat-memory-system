@@ -18,7 +18,8 @@ sample_session_store = {
         "memory_store": {
             "shortMemories": "",
             "midMemories": "",
-            "longMemories": ""
+            "longMemories": "",
+            "totalMemories": ""
         },
         "long_conversation_logs": {
             "very_long_log": [
@@ -97,6 +98,7 @@ async def main():
     print(f"短期記憶: {memory_store['shortMemories'][:100]}..." if memory_store['shortMemories'] else "短期記憶: (空)")
     print(f"中期記憶: {memory_store['midMemories'][:100]}..." if memory_store['midMemories'] else "中期記憶: (空)")
     print(f"長期記憶: {memory_store['longMemories'][:100]}..." if memory_store['longMemories'] else "長期記憶: (空)")
+    print(f"総合記憶: {memory_store['totalMemories'][:100]}..." if memory_store['totalMemories'] else "総合記憶: (空)")
     
     logs = sample_session_store[client_id]["long_conversation_logs"]
     print(f"midLogエントリ数: {len(logs['midLog'])}")

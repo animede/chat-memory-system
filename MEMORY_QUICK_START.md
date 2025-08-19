@@ -2,11 +2,11 @@
 
 ## 📚 システム概要
 
-この会話メモリシステムは、長期間の会話を効率的に記憶・管理する3層構造のメモリシステムです。
+この会話メモリシステムは、長期間の会話を効率的に記憶・管理する4層構造のメモリシステムです。
 
 ```
-🔄 リアルタイム → 📝 短期記憶 → 📋 中期記憶 → 🗃️ 長期記憶
-   (全会話)      (1日)      (1週間)      (数週間〜)
+🔄 リアルタイム → 📝 短期記憶 → 📋 中期記憶 → 🗃️ 長期記憶 → 🧠 総合記憶
+   (全会話)      (1日)      (1週間)      (数週間〜)     (全期間統合)
 ```
 
 ## 🚀 クイックスタート
@@ -39,6 +39,9 @@ mid_memory = session_store[client_id]["memory_store"]["midMemories"]
 
 # 長期記憶（長期統合要約）
 long_memory = session_store[client_id]["memory_store"]["longMemories"]
+
+# 総合記憶（全期間統合要約）
+total_memory = session_store[client_id]["memory_store"]["totalMemories"]
 ```
 
 ## 🏗️ メモリ構造の仕組み
